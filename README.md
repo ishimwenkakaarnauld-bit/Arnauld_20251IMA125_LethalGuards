@@ -239,10 +239,7 @@ By integrating Oracle Database with an interactive management dashboard, the inn
 
 The solution demonstrates how SQL, PL/SQL and Oracle APEX can work together to improve efficiency, accountability and decision-making within a modern private security company.
 
-**Innovation Developer:** ISHIMWE NKAKA Arnauld  
-**Student ID:** 20251IMA125  
-**Project:** LETHAL GUARDS  
-**Institution:** Adventist University of Central Africa (AUCA)
+
 
 # 10. Data Pipeline
 
@@ -259,7 +256,7 @@ The pipeline includes:
 7. Innovation – Connecting the database to the interactive tool.
 8. Final Results – Displaying operational information and reports.
 
-**Pipeline Diagram:** `docs/pipeline/data_pipeline.png`
+**Pipeline Diagram:** `docs/pipeline/LETHAL_GUARDS_Data_Pipeline.png`
 
 # 11. Challenges and Future Improvements
 
