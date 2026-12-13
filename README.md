@@ -65,25 +65,76 @@ This process aims to improve accountability and ensure that security personnel a
 
 # 5. Data Source
 
-**Dataset Name:** [Insert actual dataset name]
+# DATA SOURCE
+## LETHAL GUARDS – Modern Security Management System
 
-**Dataset Source:** [Insert original source and URL]
+### 1. Introduction
 
-**Dataset License:** [Insert actual license]
+The LETHAL GUARDS project uses security-industry information and structured sample records to support the design, development, testing, and implementation of its database management system.
 
-**Dataset Size:** [Insert actual file size]
+The data focuses on private security company operations, including security personnel, client information, guard assignments, attendance, security incidents, and equipment management.
 
-**Number of Records:** [Insert actual number of records]
+### 2. Sources of Information
 
-The dataset is used as the foundation for populating and testing the database.
+The project uses the following sources:
 
-Dataset documentation is maintained in:
+**A. Rwanda National Police (RNP)**
 
-`data/dataset_card.md`
+Provides information about private security operations in Rwanda, including security personnel training, professional standards, company supervision, and industry regulations.
 
-The original dataset is stored in:
+Website: https://www.police.gov.rw/
 
-`data/raw/`
+**B. Rwanda Private Security Services Law No. 16bis/2020**
+
+Provides the legal framework governing private security service providers in Rwanda.
+
+Source: Official Gazette of the Republic of Rwanda, 19 October 2020.
+
+Website: https://www.mininter.gov.rw/
+
+**C. International Labour Organization (ILO)**
+
+Provides research and statistical information about the private security workforce, employment conditions, and industry development.
+
+Website: https://www.ilo.org/
+
+**D. Mercenomics Security Datasets**
+
+Provides publicly available information about private security companies and security personnel in different countries.
+
+Website: https://mercenomics.org/data/
+
+### 3. Data Categories
+
+The LETHAL GUARDS database is designed to manage the following information:
+
+- Security guard records.
+- Client registration records.
+- Security deployment information.
+- Attendance and shift records.
+- Security incident reports.
+- Security equipment records.
+- Patrol schedules.
+
+### 4. Data Preparation
+
+The collected information is reviewed and organized before being used in the database.
+
+The preparation process includes:
+- Identifying missing information.
+- Removing duplicate records.
+- Standardizing data formats.
+- Organizing information into related tables.
+- Applying primary and foreign key relationships.
+- Validating records before insertion.
+
+### 5. Data Usage
+
+The prepared data is used to populate and test the Oracle Database.
+
+It supports SQL queries, PL/SQL procedures, database triggers, analytical reports, and the LETHAL GUARDS management dashboard.
+
+**Important:** Any sample guard, client, attendance, or incident records created specifically for testing are synthetic records and do not represent actual employees, clients, or security incidents.
 
 # 6. Database Design
 
@@ -256,7 +307,7 @@ The pipeline includes:
 7. Innovation – Connecting the database to the interactive tool.
 8. Final Results – Displaying operational information and reports.
 
-**Pipeline Diagram:** `docs/pipeline/LETHAL_GUARDS_Data_Pipeline.png`
+**Pipeline Diagram:** `docs/design/LETHAL_GUARDS_Data_Pipeline.png`
 
 # 11. Challenges and Future Improvements
 
@@ -354,7 +405,25 @@ LETHAL GUARDS demonstrates the application of database management concepts to a 
 By combining Oracle Database, SQL, and PL/SQL, the project aims to establish a structured system for managing security personnel, client information, deployments, attendance, patrols, and incidents.
 
 The project demonstrates how database technologies can support operational efficiency, data integrity, accountability, and informed decision-making in a modern security company.
+## References
 
+ASIS International. (2022). *Management system for quality of private security company operations: Requirements with guidance (PSC.1-2022).* https://www.asisonline.org/security-news/standards-guidelines/management-system-for-quality-private-security-company-operations/
+
+International Code of Conduct Association. (2024). *International code of conduct for private security service providers.* https://icoca.ch/the-code/
+
+International Labour Organization. (2022). *Statistical profile: Private security services sector.* International Labour Organization. https://www.ilo.org/publications/private-security-services-sector
+
+Ministry of Justice, Republic of Rwanda. (2020). *Law No. 16bis/2020 of 07/09/2020 governing private security services.* Official Gazette of the Republic of Rwanda.
+
+Oracle Corporation. (n.d.). *Oracle Database documentation.* https://docs.oracle.com/en/database/
+
+Oracle Corporation. (n.d.). *Oracle APEX documentation.* https://docs.oracle.com/en/database/oracle/apex/
+
+Rwanda National Police. (2024). *RNP, Ministry of Labour to enforce labour law in private security service providers.* https://police.gov.rw/
+
+Rwanda National Police. (2025). *Private security companies guided on decent work and service standards.* https://police.gov.rw/
+
+Rwanda National Police. (n.d.). *From gatekeepers to professionals: How Rwanda National Police is shaping private security service.* https://police.gov.rw/
 ---
 
 **Developed by:** ISHIMWE NKAKA Arnauld  
