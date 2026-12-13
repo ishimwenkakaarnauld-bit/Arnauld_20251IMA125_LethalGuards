@@ -206,7 +206,7 @@ Security measures include:
 The system is designed to ensure that database operations follow the defined business rules.
 
 # 9. Innovation
-# INNOVATION PROPOSAL
+
 ## LETHAL GUARDS SMART SECURITY MANAGEMENT & MONITORING SYSTEM
 
 ### 1. Introduction
